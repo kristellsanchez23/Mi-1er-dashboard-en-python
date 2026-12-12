@@ -1,4 +1,3 @@
-[readme_del_proyecto.md](https://github.com/user-attachments/files/36262607/readme_del_proyecto.md)
 # Dashboard Comercial — Tienda de Accesorios Tecnológicos
 
 Dashboard interactivo desarrollado en **Python** con **Streamlit**, **Pandas** y **Plotly Express** para analizar las operaciones de venta de una tienda de accesorios tecnológicos (mouse, teclados y monitores) entre enero y abril de 2026.
